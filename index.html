@@ -21,6 +21,7 @@ description: "Qian-Rui Lee — PhD student in physics at National Tsing Hua Univ
   <p class="eyebrow">Latest preprint</p>
   <h2><a href="{{ featured.url | relative_url }}">{{ featured.title }}</a></h2>
   <p>{{ featured.authors | join: ', ' }} · {{ featured.venue }}</p>
+  {% if featured.description %}<p>{{ featured.description | escape }}</p>{% endif %}
   <div class="action-row">
     <a class="button primary" href="{{ featured.url | relative_url }}">Abstract &amp; citation</a>
     {% if featured.arxiv_url %}<a class="button" href="{{ featured.arxiv_url }}">arXiv</a>{% endif %}
@@ -33,7 +34,7 @@ description: "Qian-Rui Lee — PhD student in physics at National Tsing Hua Univ
 <section>
   <div class="section-heading"><h2>Research</h2><a href="{{ '/research/' | relative_url }}">Research overview →</a></div>
   <div class="research-grid">
-    <article><h3>Quantum many-body physics</h3><p>Critical phenomena, exactly solvable models, quantum geometry, and structural descriptions of many-body systems.</p></article>
+    <article><h3>Quantum many-body physics</h3><p>Critical phenomena, exactly solvable models, the excitation channels that shape quantum geometry, and probability currents in stationary states.</p></article>
     <article><h3>Machine learning for physics</h3><p>Generative modeling, Flow Matching, equivariant neural networks, and physically constrained learning architectures.</p></article>
     <article><h3>Geometric & mathematical physics</h3><p>Hamiltonian general relativity, connection formulations, gauge structure, and geometric methods across field theory.</p></article>
     <article><h3>Scientific computation</h3><p>GPU Monte Carlo, tensor and linear-algebra tooling, and reproducible numerical workflows for physics.</p></article>
@@ -42,7 +43,8 @@ description: "Qian-Rui Lee — PhD student in physics at National Tsing Hua Univ
 
 <section>
   <div class="section-heading"><h2>Selected publications & notes</h2><a href="{{ '/publications/' | relative_url }}">All publications →</a></div>
-  <div class="pub-list">{% assign selected = site.publications | where: 'selected', true | sort: 'citation_date' | reverse %}{% for pub in selected limit:4 %}{% include publication-item.html pub=pub %}{% endfor %}</div>
+  {% assign selected = site.publications | where: 'selected', true | where_exp: 'pub', 'pub.featured != true' | sort: 'citation_date' | reverse %}
+  <div class="pub-list">{% for pub in selected limit:4 %}{% include publication-item.html pub=pub %}{% endfor %}</div>
 </section>
 
 <section>

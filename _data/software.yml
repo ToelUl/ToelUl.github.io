@@ -1,3 +1,9 @@
+- name: "Quantum Undercurrents: Numerical Supplement"
+  url: "https://github.com/ToelUl/quantum-undercurrents"
+  description: "Python code and reference data for reproducing the currents and population slopes in Table I and testing when momentum circulation on a triangle is a quantum undercurrent."
+  tags: ["quantum correlations", "Schmidt circulation", "reproducibility"]
+  selected: true
+
 - name: "Channel Concentration Companion"
   url: "https://github.com/ToelUl/channel-concentration/tree/companion-2026-09-21-rc1"
   description: "Versioned code, data, and figure regeneration for the channel-concentration preprint."

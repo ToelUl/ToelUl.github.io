@@ -12,7 +12,7 @@ Department of Physics, National Tsing Hua University, Hsinchu, Taiwan
 
 ## Research profile
 
-Theoretical and computational many-body physics; critical phenomena; machine learning for physics; generative modeling and scientific sampling; quantum and geometric structures; lattice field theory; scientific computing.
+Theoretical and computational many-body physics, critical phenomena, quantum geometry, and quantum correlations. Machine learning for physics, generative modeling, scientific sampling, lattice field theory, and scientific computing.
 
 ## Academic profiles
 
