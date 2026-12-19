@@ -16,7 +16,6 @@ release_url: "https://github.com/ToelUl/channel-concentration/releases/tag/compa
 pdf_local: false
 scholar_index: true
 selected: true
-featured: true
 math: true
 bibtex: |
   @misc{Lee2026ChannelConcentration,
